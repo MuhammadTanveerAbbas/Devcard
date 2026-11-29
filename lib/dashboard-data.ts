@@ -42,15 +42,15 @@ export const STATS_IDENTITY = {
 
 /* Real project links. Shown in the Open Source tab of the stats side. */
 export const PROJECTS = [
-  { name: "Kanbi", icon: "/Project-icons/kanbi.png", url: "https://kanbi.vercel.app/" },
-  { name: "Clario", icon: "/Project-icons/clario.png", url: "https://clario-hub.vercel.app/dashboard" },
-  { name: "Subsight", icon: "/Project-icons/subsight.svg", url: "https://subsight-tracker.vercel.app/" },
-  { name: "Loopr", icon: "/Project-icons/loopr.svg", url: "https://loopr-io.vercel.app/" },
-  { name: "Keyping", icon: "/Project-icons/keyping.svg", url: "https://key-ping.vercel.app/" },
-  { name: "Readlyn", icon: "/Project-icons/readlyn.svg", url: "https://readlyn.vercel.app/" },
+  { name: "Kanbi", icon: "/Project-icons/Kanbi.png", url: "https://kanbi.vercel.app/" },
+  { name: "Clario", icon: "/Project-icons/Clario.png", url: "https://clario-hub.vercel.app/dashboard" },
+  { name: "Subsight", icon: "/Project-icons/Subsight.png", url: "https://subsight-tracker.vercel.app/" },
+  { name: "Loopr", icon: "/Project-icons/Loopr.png", url: "https://loopr-io.vercel.app/" },
+  { name: "Keyping", icon: "/Project-icons/Keyping.png", url: "https://key-ping.vercel.app/" },
+  { name: "Readlyn", icon: "/Project-icons/Readlyn.png", url: "https://readlyn.vercel.app/" },
   {
     name: "Minimalist Toolkit",
-    icon: "/Project-icons/minimalist-toolkit.png",
+    icon: "/Project-icons/Minimalist-Toolkit.png",
     url: "https://minimalist-toolkit.vercel.app/",
   },
 ] as const;
