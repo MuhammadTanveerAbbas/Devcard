@@ -345,11 +345,11 @@ export function ProfileCard({ data }: { data: DashboardData }) {
                   )}
                 </button>
 
-                <h1 className="mt-2.5 text-center font-display text-[length:var(--name)] font-semibold leading-[1.12] tracking-[-0.02em] text-neutral-900 dark:text-neutral-50 max-sm:text-[0.95rem]">
+                <h1 className="mt-2.5 text-center font-display text-[length:var(--name)] font-semibold leading-[1.12] tracking-[-0.02em] text-neutral-900 dark:text-neutral-50 max-sm:text-[1.2rem]">
                   {PROFILE.name}
                 </h1>
 
-                <p className="mt-1 text-center font-display text-[length:var(--title)] font-medium leading-snug tracking-[-0.01em] text-neutral-500 dark:text-neutral-400 max-sm:text-[0.65rem]">
+                <p className="mt-1 text-center font-display text-[length:var(--title)] font-medium leading-snug tracking-[-0.01em] text-neutral-500 dark:text-neutral-400 max-sm:text-[0.9rem]">
                   {PROFILE.title}
                 </p>
 
@@ -370,7 +370,7 @@ export function ProfileCard({ data }: { data: DashboardData }) {
               </div>
 
               {/* About text */}
-              <p className="my-[var(--gap)] text-center text-[length:var(--body-text)] leading-[1.7] font-medium text-neutral-500 dark:text-neutral-400 max-w-[300px] mx-auto max-sm:text-[10px]">
+              <p className="my-[var(--gap)] text-center text-[length:var(--body-text)] leading-[1.7] font-medium text-neutral-500 dark:text-neutral-400 max-w-[300px] mx-auto max-sm:text-[12px]">
                 {PROFILE.about}
               </p>
 
