@@ -37,7 +37,7 @@ const PROFILE = {
   email: "muhammadtanveerabbas.contact@gmail.com",
   calUrl: "https://cal.com/muhammadtanveerabbas",
   portfolioUrl: "https://muhammadtanveerabbas.vercel.app",
-  studioUrl: "https://muhammadtanveerabbas.vercel.app",
+  studioUrl: "https://themvpguy.vercel.app",
   resumeUrl: "/Resume.pdf",
 };
 
